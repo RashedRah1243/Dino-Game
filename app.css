@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.background{
+    background: url('https://t3.ftcdn.net/jpg/00/88/98/18/360_F_88981880_YjJManMJ6hJmKr5CZteFJAkEzXIh8mxW.jpg');
+    background-size: cover;
+    width: 100dvw;
+    height: 100dvh;
+    position: absolute;
+}
+
+.dino{
+    background: url('sprite.png');
+    background-repeat: no-repeat;
+    background-size: 400px 300px;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    z-index: 20;
+    animation: xDino steps(4) 600ms infinite,
+        yDino steps(2) 1.2s infinite;
+}
+
+@keyframes xDino {
+    from {
+        background-position-x: 0px
+    }
+
+    to{
+        background-position-x: -400px
+    }
+}
+
+@keyframes yDino {
+    from{ 
+        background-position-y: 0px
+    }
+
+    to{
+        background-position-y: -200px
+    }
+}
+
+.cactus div{
+    width: 40px;
+    height: 70px;
+    position: absolute;
+    background: url('https://th.bing.com/th/id/R.9483b8851ffa051bdf6062edb0c11d80?rik=tf8S494gaq7AZw&pid=ImgRaw&r=0');
+    background-size: contain;
+}
+
+
+.scoreBoard{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.restart{
+    padding: 10px 50px;
+    font-size: 20px;
+    font-weight: 500;
+    background-color: white;
+    cursor: pointer;
+}
+
+.scores{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    border: 3px solid grey;
+    padding: 5px;
+}
+
+.congrats{
+    display: none;
+}
+
+.clouds div{
+    background: url('https://static.vecteezy.com/system/resources/thumbnails/013/442/194/small_2x/illustration-of-pixel-cloud-icon-png.png');
+    position: absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
